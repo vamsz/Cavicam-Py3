@@ -1,0 +1,5 @@
+opencv-python>=4.5
+numpy>=1.20
+matplotlib>=3.3
+# picamera2 and RPi.GPIO are installed via apt on Raspberry Pi:
+#   sudo apt install python3-picamera2 python3-rpi.gpio
